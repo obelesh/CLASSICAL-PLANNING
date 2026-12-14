@@ -1,9 +1,9 @@
 # ExpNo:10 Implementation of Classical Planning Algorithm
 
 
-<h3>Name: Rakshatha S A                     </h3>
-<h3>Register Number: 212225220079               </h3>
-<h3>Date: 2 December 2026               </h3>
+<h3>Name: Obelesh R                    </h3>
+<h3>Register Number: 212224040228              </h3>
+
 
 <H3>Aim:</H3>
 <p>
